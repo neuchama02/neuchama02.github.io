@@ -1,0 +1,1 @@
+window.DATA={title:'Dear, my OC',hero:'',heroHeight:240,heroPosition:50,colors:['#fcfaf7','#f0e7dd','#d5c1ad','#a58a73','#594638'],fontSize:16,intro:'',updates:[],links:[],characters:[],couples:[],gallery:[]};
